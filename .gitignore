@@ -1,0 +1,19 @@
+# Secrets — never commit
+.streamlit/secrets.toml
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Disk caches (derived data, rebuilt from the database)
+data/sales_cache/
+data/counters_cache/
